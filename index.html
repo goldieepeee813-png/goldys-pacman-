@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goldyporter's Pacman — Neon Edition</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="branding">GOLDYPORTER'S PACMAN</div>
+    <div class="top-controls">
+      <label>Difficulty
+        <select id="difficulty">
+          <option value="easy" selected>Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <label>Sound
+        <select id="sound">
+          <option value="on" selected>On</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+      <button id="playPause" class="btn">Play</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left: Touch controls -->
+    <aside class="leftpad" id="touchControls">
+      <button data-dir="up">⬆︎</button>
+      <div class="lr">
+        <button data-dir="left">⬅︎</button>
+        <button data-dir="down">⬇︎</button>
+        <button data-dir="right">➡︎</button>
+      </div>
+      <div class="hint">Tap to move • Space to pause</div>
+    </aside>
+
+    <!-- Center: Game canvas -->
+    <section class="stage">
+      <canvas id="game" width="672" height="640"></canvas>
+    </section>
+
+    <!-- Right: Score panel -->
+    <aside class="rightpanel">
+      <div class="panel">
+        <div class="name">goldyporter</div>
+        <div id="score" class="stat">Score: 0</div>
+        <div id="highScore" class="stat">High: 0</div>
+        <div id="lives" class="stat">Lives: 3</div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <small>© 2025 goldyporter • Neon blue maze • Mobile + PC</small>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
